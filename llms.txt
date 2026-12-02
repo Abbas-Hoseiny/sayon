@@ -25,7 +25,18 @@ Say On is a free language and pronunciation trainer for iPhone and iPad. You hea
 
 - [English](https://abbas-hoseiny.github.io/sayon/): landing page in English
 - [Deutsch](https://abbas-hoseiny.github.io/sayon/de/): landing page in Deutsch
-- [Privacy policy](https://abbas-hoseiny.github.io/sayon/privacy.html): en, de on one page
+- [Türkçe](https://abbas-hoseiny.github.io/sayon/tr/): landing page in Türkçe
+- [العربية](https://abbas-hoseiny.github.io/sayon/ar/): landing page in العربية
+- [Українська](https://abbas-hoseiny.github.io/sayon/uk/): landing page in Українська
+- [Русский](https://abbas-hoseiny.github.io/sayon/ru/): landing page in Русский
+- [Polski](https://abbas-hoseiny.github.io/sayon/pl/): landing page in Polski
+- [Română](https://abbas-hoseiny.github.io/sayon/ro/): landing page in Română
+- [فارسی](https://abbas-hoseiny.github.io/sayon/fa/): landing page in فارسی
+- [Kurdî](https://abbas-hoseiny.github.io/sayon/ku/): landing page in Kurdî
+- [Shqip](https://abbas-hoseiny.github.io/sayon/sq/): landing page in Shqip
+- [Español](https://abbas-hoseiny.github.io/sayon/es/): landing page in Español
+- [Italiano](https://abbas-hoseiny.github.io/sayon/it/): landing page in Italiano
+- [Privacy policy](https://abbas-hoseiny.github.io/sayon/privacy.html): en, de, tr, ar, uk, ru, pl, ro, fa, ku, sq, es, it on one page
 - [Support](https://abbas-hoseiny.github.io/sayon/support.html): questions and answers in German and English
 
 ## FAQ
