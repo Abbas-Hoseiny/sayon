@@ -424,7 +424,33 @@ def write(rel, content):
     print(f"{rel:24} {len(content.encode()):7d} bytes")
 
 
+def preview(target):
+    """Copy of the site with relative paths, for looking at it from a folder (no web server at /sayon/ needed):
+    python3 build.py --preview /some/folder"""
+    import shutil
+    out = pathlib.Path(target)
+    pages = {p + "index.html": landing(c) for c, _, _, _, p, _ in LANGS}
+    pages.update({"privacy.html": privacy_page(), "support.html": support_page()})
+    for rel, content in pages.items():
+        up = "../" * rel.count("/")
+        for c, _, _, _, p, _ in LANGS:
+            content = content.replace(f'href="{SITE}{p}"', f'href="{up}{p}index.html"')
+        content = content.replace(SITE, up).replace(BASE, up)
+        path = out / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+    for name in ("style.css", "icon.png", "apple-touch-icon.png", "app-store-badge.svg", "og.png"):
+        shutil.copy2(ROOT / name, out / name)
+    if (ROOT / "img").exists():
+        shutil.copytree(ROOT / "img", out / "img", dirs_exist_ok=True)
+    print(f"preview: {len(pages)} pages in {out}")
+
+
 if __name__ == "__main__":
+    import sys
+    if "--preview" in sys.argv:
+        preview(sys.argv[sys.argv.index("--preview") + 1])
+        sys.exit(0)
     for c, _, _, _, p, _ in LANGS:
         write(p + "index.html", landing(c))
     write("privacy.html", privacy_page())
