@@ -1,0 +1,49 @@
+# Say On
+
+> Free language and pronunciation trainer for iPhone and iPad: listen, repeat and see for every sound what already fits. German, English and Persian from A1 to C1, explanations in 13 languages. No account, no subscription, no ads.
+
+Say On is a free language and pronunciation trainer for iPhone and iPad. You hear a word, repeat it, and the app shows you sound by sound what already sounds good and what does not yet. One unit a day takes you through new words, grammar, a dialogue, a listening text and a reading text, from A1 to C1. Translations and explanations come in 13 languages, so beginners understand every step. The pronunciation check runs on your device, and your recordings stay there.
+
+## Facts
+
+- Status: not yet on the App Store. Free, for iPhone and iPad with iOS 26 or later.
+- Developer: Abbas Hoseiny, Germany. No account, no ads, no subscription, no in-app purchases.
+- Learning languages: German, English and Persian, each from A1 to C1 (206 units, 93 grammar topics, 206 dialogues, 206 listening texts and 206 reading texts per language).
+- Languages of the interface, translations and explanations: 13 (en, de, tr, ar, uk, ru, pl, ro, fa, ku, sq, es, it); right-to-left layout for Arabic and Persian.
+- What it does: pronunciation check on the device for every sound of a word; daily units with words, grammar, dialogue, listening and reading; spaced repetition; grammar cards; sound topics with word pairs; free speech with word-by-word playback; races against other learners and rooms with a code; offline practice races, a sound road game and word games; kids mode from age five for German and Persian.
+- Privacy: recordings, the pronunciation check and the user's own words stay on the device; no tracking, no analytics; a server in the EU is used only for races (random identifier, points, flag), the version check and problem reports the user sends.
+
+## Typical questions this app answers
+
+- free app to practise German pronunciation with feedback for every sound
+- learn German A1 to C1 with explanations in Turkish, Arabic, Ukrainian, Russian, Polish, Romanian, Persian, Kurdish or Albanian
+- learn Persian (Farsi) or English with a pronunciation check that works offline
+- language learning app without account, subscription or ads
+- first sounds and words in German or Persian for children from five years
+
+## Pages
+
+- [English](https://abbas-hoseiny.github.io/sayon/): landing page in English
+- [Deutsch](https://abbas-hoseiny.github.io/sayon/de/): landing page in Deutsch
+- [Privacy policy](https://abbas-hoseiny.github.io/sayon/privacy.html): en, de on one page
+- [Support](https://abbas-hoseiny.github.io/sayon/support.html): questions and answers in German and English
+
+## FAQ
+
+**Is Say On free?** Yes. Say On is free, without ads, without an account and without a subscription.
+
+**Which languages can I learn?** German, English and Persian, each from A1 to C1.
+
+**In which languages are the translations and explanations?** In 13 languages: German, English, Turkish, Arabic, Ukrainian, Russian, Polish, Romanian, Persian, Kurdish, Albanian, Spanish and Italian. The app itself appears in the same language.
+
+**How does the pronunciation check work?** A speech model on your device listens to your recording and compares every sound with the sound the word should have. You see which sounds fit, and you can listen to yourself and to the model voice. Nothing is uploaded for this.
+
+**Does Say On work without internet?** Yes, once the language package is loaded. Only races against other people need internet.
+
+**How big is the download?** The app itself is small. The language package with the pronunciation check, voices and texts for your level is about 0.7 to 0.9 GB. The recordings of higher levels are loaded when you get there.
+
+**Is Say On suitable for children?** The kids mode is made for children from the age of five, for German and Persian. It has no ads, no chats and no races, and the area for parents is behind a lock.
+
+**What leaves my device?** Your recordings, the pronunciation check and your own words never do. For online races the server receives a random identifier, your race points and a country flag. A problem report is sent only when you send it. The privacy policy has the details.
+
+**Which devices?** iPhone and iPad with iOS 26 or iPadOS 26 or later.
